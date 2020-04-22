@@ -10,6 +10,12 @@ For items marked with bold text, the prerequisites MUST be outlined in the descr
 
 The workshop difficulty badge MUST be a link to this page (Workshop Difficulty Levels).
 
+## Workshop Difficulty Badge Snippet
+
+```markdown
+[![<theory|practice>: <level>](https://img.shields.io/badge/practice-<level>-<color>)](https://github.com/raini-dev/raini/wiki/Workshop-Difficulty-Levels)
+```
+
 |Level| Description | Badge examples |
 |-----|-------------|----------------|
 | n/a   | The block is out of the scope of the workshop. | [![theory: n/a](https://img.shields.io/badge/theory-n%2Fa-lightgrey)](https://github.com/raini-dev/raini/wiki/Workshop-Difficulty-Levels) [![practice: n/a](https://img.shields.io/badge/practice-n%2Fa-lightgrey)](https://github.com/raini-dev/raini/wiki/Workshop-Difficulty-Levels) |
