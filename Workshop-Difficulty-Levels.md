@@ -16,7 +16,7 @@ The workshop difficulty badge MUST be a link to this page (Workshop Difficulty L
 [![<theory|practice>: <level>](https://img.shields.io/badge/practice-<level>-<color>)](https://github.com/raini-dev/raini/wiki/Workshop-Difficulty-Levels)
 ```
 
-### Levels
+## Levels
 
 |Level| Description | Badge examples |
 |-----|-------------|----------------|
